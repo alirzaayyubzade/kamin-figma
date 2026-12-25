@@ -83,19 +83,10 @@ header {
             align-items: center;
             gap: 3rem;
 
-            i {
-                display: block;
-            }
-
-
 
             .links {
                 display: flex;
                 gap: 1rem;
-
-                i {
-                    display: none;
-                }
             }
 
             a {
@@ -109,6 +100,12 @@ header {
             a:hover {
                 color: greenyellow;
             }
+
+
+            i {
+                display: none;
+            }
+
 
             .phone-btn {
                 display: flex;
@@ -354,7 +351,7 @@ header {
 }
 
 .fuel-section {
-    margin-top: 4rem;
+    margin-top: 5rem;
 
 
     .fuel-heading {
@@ -573,6 +570,15 @@ header {
             margin: 0 auto;
         }
     }
+
+
+    .invisible {
+        display: none;
+    }
+
+    .smart-chimney-second {
+        display: none;
+    }
 }
 
 
@@ -784,6 +790,7 @@ header {
 
                         button {
                             padding: 0.5rem 1rem;
+                            font-family: 'Montserrat';
                             background-color: gray;
                             color: white;
                             box-shadow: 0 0 0 1px rgb(99 102 241 / 0.45), 0 10px 28px rgb(99 102 241 / 0.22);
@@ -894,4 +901,967 @@ header {
         filter: blur(0);
     }
 
+}
+
+
+.blackBox-section1,
+.blackBox-section2 {
+
+    margin-top: 5rem;
+
+    h2 {
+        font-family: 'Montserrat';
+        font-weight: 250;
+        font-size: 40px;
+        line-height: 55px;
+        letter-spacing: 7%;
+        text-align: center;
+        text-transform: uppercase;
+        margin: 0 auto;
+        background: linear-gradient(249.07deg, #FFFFFF 36.17%, rgba(255, 255, 255, 0) 97.71%) text;
+        color: transparent;
+    }
+
+    .box-container {
+        display: flex;
+        gap: 2.1rem;
+        margin-top: 2.5rem;
+
+
+        .bb-box {
+            width: 370px;
+            height: 267px;
+        }
+    }
+}
+
+
+
+.customChimney {
+    margin-top: 5rem;
+
+    h5 {
+        font-family: 'Montserrat';
+        font-weight: 500;
+        font-size: 10px;
+        line-height: 55px;
+        letter-spacing: 20%;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    h2 {
+        font-family: 'Montserrat';
+        font-weight: 250;
+        font-size: 40px;
+        line-height: 55px;
+        letter-spacing: 7%;
+        text-align: center;
+        text-transform: uppercase;
+        background: linear-gradient(235.41deg, #FFFFFF 28.47%, rgba(255, 255, 255, 0.18) 91.88%) text;
+        color: transparent;
+    }
+
+    .custom-specs {
+        width: 100%;
+        margin-top: 2.2rem;
+
+        .customization {
+            display: flex;
+            gap: 4rem;
+            width: 100%;
+
+            .custom-details {
+                display: flex;
+                flex-direction: column;
+                gap: 1.8rem;
+
+                .custom-length {
+                    width: 68%;
+
+                    h5 {
+                        font-family: 'Montserrat';
+                        font-weight: 500;
+                        font-size: 10px;
+                        line-height: 55px;
+                        letter-spacing: 20%;
+                        text-transform: uppercase;
+                        color: rgba(255, 255, 255, 0.5);
+                    }
+
+                    .chimneyLength {
+                        display: flex;
+                        gap: 1rem;
+                        align-items: center;
+
+                        p {
+                            font-family: 'Montserrat';
+                            font-weight: 500;
+                            font-size: 18px;
+                            line-height: 55px;
+                            letter-spacing: 0%;
+                            text-align: center;
+                        }
+
+                        .yellow-part {
+                            position: relative;
+                            width: 296px;
+                            height: 2px;
+                            background-color: rgba(255, 207, 122, 1);
+
+                            .yellow-square {
+                                position: absolute;
+                                background-color: rgba(255, 207, 122, 1);
+                                width: 30px;
+                                height: 30px;
+                                right: 0;
+                                top: -12px;
+                            }
+                        }
+
+
+                        .gray-part {
+                            transform: translateX(-22%);
+                            right: 0;
+                            width: 99px;
+                            height: 2px;
+                            background-color: rgba(100, 100, 100, 1);
+                        }
+
+                    }
+                }
+
+                .custom-panel {
+                    width: 34%;
+
+                    .carousel {
+                        display: flex;
+                        padding: 1rem;
+                        overflow-x: auto;
+                        gap: 1rem;
+
+                        .group-panels {
+                            display: flex;
+                            background-color: transparent;
+                            gap: 1rem;
+                            animation: spin 5s infinite linear;
+                        }
+                    }
+
+                    .carousel::-webkit-scrollbar {
+                        display: none;
+                    }
+                }
+
+                .add-functions {
+                    display: flex;
+                    flex-direction: column;
+                    width: 34%;
+
+                    .functions-container {
+                        display: flex;
+
+                        .functions {
+                            display: flex;
+                            flex-direction: column;
+                            gap: 0.1rem;
+                            width: 100%;
+
+                            .input-label {
+                                display: flex;
+                                justify-content: space-between;
+                                align-items: center;
+
+
+                                label {
+                                    font-weight: 500;
+                                    font-size: 0.7rem;
+                                    line-height: 30px;
+                                    letter-spacing: 0%;
+                                    color: rgba(255, 255, 255, 1);
+                                    font-family: 'Montserrat';
+                                }
+
+                                input[type="checkbox"] {
+                                    appearance: none;
+                                    width: 30px;
+                                    height: 30px;
+                                    border: 1px solid rgb(255, 207, 122);
+                                    border-radius: 4px;
+                                    background-color: rgb(29, 29, 28);
+                                    cursor: pointer;
+                                }
+
+                                input[type="checkbox"]:checked {
+                                    background-color: rgb(255, 207, 122);
+                                }
+                            }
+                        }
+                    }
+
+                    .functions-right {
+                        margin-left: 5rem;
+                    }
+                }
+            }
+        }
+
+
+        .features {
+            display: flex;
+            height: 120px;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 3rem;
+
+            h5 {
+                font-family: 'Montserrat';
+                font-weight: 500;
+                font-size: 0.6rem;
+                color: rgba(255, 255, 255, 0.5);
+                text-transform: uppercase;
+            }
+
+            .chimney-width {
+                display: flex;
+                height: 120px;
+                flex-direction: column;
+                justify-content: space-between;
+
+                p {
+                    font-family: 'Montserrat';
+                    font-weight: 400;
+                    font-size: 1.2rem;
+                }
+            }
+
+
+            .colorOfPanel {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                height: 120px;
+
+                input[type="color"] {
+                    appearance: none;
+                    -webkit-appearance: none;
+                    border: none;
+                    border-radius: 50%;
+                    width: 40px;
+                    height: 40px;
+                    cursor: pointer;
+                }
+
+
+                input[type="color"]::-webkit-color-swatch-wrapper {
+                    padding: 0px;
+                }
+
+                input[type="color"]::-webkit-color-swatch {
+                    border: none;
+                    border-radius: 50%;
+                }
+            }
+
+            .chimney-price {
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                height: 120px;
+
+                p {
+                    font-family: 'Montserrat';
+                    font-weight: 300;
+                    font-size: 1.8rem;
+                    color: rgba(255, 207, 122, 1);
+                }
+            }
+
+
+            button {
+                height: fit-content;
+                padding: 0.8rem 2.7rem;
+                background: linear-gradient(270.21deg, rgba(249, 139, 77, 0.8) 18.08%, rgba(255, 103, 82, 0.8) 68.72%);
+                backdrop-filter: blur(50px);
+                font-family: 'Montserrat';
+                font-weight: 500;
+                font-size: 0.9rem;
+                border: none;
+                text-align: center;
+            }
+        }
+    }
+}
+
+
+@keyframes spin {
+    from {
+        translate: 0;
+    }
+
+
+    to {
+        translate: -100%;
+    }
+}
+
+
+footer {
+    padding-top: 3.6rem;
+    margin-top: 5rem;
+    background-color: rgba(18, 18, 18, 1);
+
+    h2 {
+        font-family: 'Montserrat';
+        font-weight: 250;
+        font-size: 40px;
+        line-height: 55px;
+        letter-spacing: 7%;
+        text-transform: uppercase;
+        background: linear-gradient(231.91deg, #FFFFFF 86.46%, gray 37.36%) text;
+        color: transparent;
+    }
+
+
+    .footer-container {
+
+        .footer-up {
+            width: 100%;
+            margin-top: 3.6rem;
+            display: grid;
+            gap: 1.5rem;
+            align-content: space-between;
+            grid-template-columns: repeat(3, 1fr);
+
+            .f-box {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+
+                p {
+                    font-family: 'Montserrat';
+                    font-weight: 300;
+                    font-size: .7rem;
+                    line-height: 36px;
+                    letter-spacing: 0%;
+                    color: rgba(148, 148, 148, 1);
+                }
+
+
+                h4 {
+                    font-family: 'Montserrat';
+                    font-weight: 300;
+                    font-size: .9rem;
+                    line-height: 33px;
+                    letter-spacing: 0%;
+                }
+            }
+
+
+
+            .telephone {
+                display: flex;
+                flex-direction: column;
+                align-items: end;
+
+                .mini-box {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 1.5rem;
+
+                    p {
+                        align-self: self-start;
+                    }
+
+                    h4 {
+                        font-size: 1.8rem;
+                    }
+                }
+
+
+            }
+
+            .email {
+                a {
+                    font-family: 'Montserrat';
+                    font-weight: 300;
+                    font-size: 1.1rem;
+                    line-height: 33px;
+                    letter-spacing: 0%;
+                }
+
+                a:visited {
+                    color: rgba(255, 207, 122, 1);
+                }
+
+            }
+
+
+            .contact-box {
+                display: flex;
+                align-items: center;
+                justify-content: end;
+
+                .contact-button {
+                    padding: 0.8rem 1.5rem;
+                    border: 1px solid rgba(206, 183, 135, 1);
+                    font-family: 'Montserrat';
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 30px;
+                    letter-spacing: 0%;
+                    text-align: center;
+                }
+            }
+
+        }
+
+
+        .footer-down {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 4rem;
+
+            .footer-logo {
+                a {
+                    font-family: 'michroma';
+                    font-weight: 400;
+                    font-size: 0.7rem;
+                    text-transform: uppercase;
+                    line-height: 70px;
+                    letter-spacing: 10.5%;
+                }
+            }
+
+            .copyright {
+                display: flex;
+                gap: 2.2rem;
+
+                p {
+                    color: rgba(109, 109, 109, 1);
+                    font-family: 'montserrat';
+                    font-weight: 400;
+                    font-size: 14px;
+                    line-height: 18px;
+                    letter-spacing: 5%;
+                }
+            }
+
+
+            .privacy-policy {
+                p {
+                    font-family: 'Montserrat';
+                    font-weight: 400;
+                    font-size: 0.7rem;
+                    line-height: 18px;
+                    letter-spacing: 5%;
+                    text-align: right;
+                    color: rgba(109, 109, 109, 1);
+                }
+            }
+        }
+
+
+    }
+
+}
+
+
+
+
+@media(max-width:1280px) {
+
+    .sameLine {
+        width: 85%;
+    }
+
+    header {
+        .hero-container {
+            .hero-headingImg {
+                .heading-service {
+                    h1 {
+                        font-size: 2.5rem;
+                        max-width: 500px;
+                    }
+                }
+            }
+        }
+    }
+
+    .fuel-section {
+        .fuel-heading {
+            .fuel-img {
+                .emptyCircle-small {
+                    top: 45%;
+                    left: 25%;
+                }
+
+                .emptyCircle-big {
+                    top: 50%;
+                    left: 40%;
+                }
+
+                .price-circle {
+                    top: 10%;
+                    justify-content: center;
+                }
+            }
+        }
+    }
+
+
+    .smart-chimney {
+        .smartChimney-bg {
+            background-size: contain;
+        }
+    }
+
+
+    .chimneyEquipments-section {
+
+        .equipment-container {
+            justify-content: center;
+            text-align: center;
+            grid-template-columns: repeat(1, 400px);
+            grid-template-rows: repeat(6, 1fr);
+
+            .fuel-block {
+                align-items: center;
+
+                p {
+                    width: 100%;
+                    border: none;
+                    font-size: 0.55rem;
+                }
+
+                .img-kamin {
+
+                    img {
+                        width: 400px;
+                    }
+
+                    .image-stick {
+                        display: none;
+                    }
+                }
+            }
+
+            .materials-devices {
+
+                .materials,
+                .devices {
+                    align-items: center;
+                }
+            }
+
+
+            .container {
+
+                .slide {
+                    .item {
+                        .content {
+                            text-align: left;
+                        }
+                    }
+                }
+            }
+        }
+
+    }
+}
+
+.blackBox-section1,
+.blackBox-section2 {
+    .box-container {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+.customChimney {
+    .custom-specs {
+        .customization {
+            .custom-details {
+                width: 70%;
+
+                .custom-length {
+                    .chimneyLength {
+                        width: 100%;
+
+                        .yellow-part {
+                            width: 120px;
+                        }
+
+                        .gray-part {
+                            transform: translateX(-30%);
+                            width: 60px;
+                        }
+                    }
+                }
+
+                .custom-panel {
+                    width: 100%;
+                }
+
+                .add-functions {
+                    .functions-container {
+                        gap: 1rem;
+                        flex-direction: column;
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media(max-width:1024px) {
+
+    .fire-section {
+        .chimney-specs {
+            flex-wrap: wrap;
+        }
+    }
+
+    .fuel-section {
+        .fuel-heading {
+            .fuel-img {
+
+                .price-circle {
+                    top: -10%;
+                    right: 15%;
+                }
+
+                .emptyCircle-small {
+                    width: 60px;
+                    height: 60px;
+                    left: 20%;
+                    top: 30%;
+                }
+
+                .emptyCircle-big {
+                    width: 90px;
+                    height: 90px;
+                    top: 40%;
+                    left: 33%;
+                }
+            }
+        }
+
+    }
+
+    .customChimney {
+        .custom-specs {
+            .customization {
+                flex-direction: column;
+
+                .custom-details {
+                    width: 100%;
+                    align-items: center;
+
+                    .custom-length {
+                        width: 100%;
+                    }
+
+                    .add-functions {
+                        width: 100%;
+
+
+                        .functions-container {
+                            width: 100%;
+                            flex-direction: row;
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .blackBox-section1,
+    .blackBox-section2 {
+
+        .box-container {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    }
+}
+
+@media(max-width:768px) {
+
+    .sameLine {
+        width: 90%;
+    }
+
+
+
+    header {
+        .nav-container {
+            nav {
+                .links {
+                    display: none;
+                }
+
+                i {
+                    display: block;
+                    color: white;
+                }
+            }
+        }
+
+        .hero-container {
+            .hero-headingImg {
+                .hero-priceImg {
+                    .hero-price {
+                        .services {
+                            flex-wrap: wrap;
+                            justify-content: center;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    .fuel-section {
+        .fuel-heading {
+            flex-wrap: wrap;
+
+            .fuel-txt {
+                width: 100%;
+                gap: 2.5rem;
+
+                .fuel-parapraph {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                    width: 100%;
+
+                    h2 {
+                        width: fit-content;
+                    }
+                }
+            }
+
+            .fuel-img {
+                .price-circle {
+                    top: 20%;
+                    right: 20%;
+                }
+
+                .circle {
+                    display: none;
+                }
+            }
+        }
+    }
+
+}
+
+@media(max-width:640px) {
+
+
+    .sameLine {
+        width: 95%;
+    }
+
+    .smart-chimney {
+        .smartChimney-bg {
+            display: none;
+        }
+
+        .invisible {
+            display: block;
+            font-family: "Montserrat";
+            font-weight: 300;
+            font-size: 20px;
+            line-height: 33px;
+            letter-spacing: 0%;
+            text-align: center;
+            max-width: 300px;
+            margin: 0 auto;
+            color: white;
+        }
+
+        .smartChimney-second {
+            display: block;
+            background: url(../fotos/smartKamin.svg) no-repeat;
+            height: 400px;
+            background-size: contain;
+
+        }
+
+    }
+
+    .fuel-section {
+        .fuel-heading {
+            flex-wrap: wrap;
+
+            .fuel-img {
+                .price-circle {
+                    width: 100px;
+                    height: 100px;
+                }
+            }
+        }
+    }
+
+
+
+    .customChimney {
+        .custom-specs {
+            .customization {
+                .custom-details {
+                    .custom-length {
+                        .chimneyLength {
+                            .gray-part {
+                                transform: translateX(-20%);
+                            }
+                        }
+                    }
+                }
+            }
+
+            .features {
+                flex-wrap: wrap;
+                gap: 1rem;
+
+
+            }
+        }
+    }
+
+
+}
+
+
+
+@media(max-width:475px) {
+
+    header {
+        .nav-container {
+            nav {
+                .phone-btn {
+                    width: 0px;
+                    height: 0px;
+                    padding: 1.5rem;
+                }
+            }
+        }
+    }
+
+    .chimneyEquipments-section {
+
+
+        .equipment-container {
+
+            .fuel-block {
+                justify-content: space-between;
+
+                h4 {
+                    font-size: 2rem;
+                }
+
+                p {
+                    font-size: 1.2rem;
+                    max-width: 50%;
+                }
+
+                .img-kamin {
+                    width: 290px;
+
+                    img {
+                        width: 100%;
+                    }
+                }
+            }
+
+
+            .equipment-txt {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+
+                h4 {
+                    font-size: 1.2rem;
+                    max-width: 60%;
+                }
+
+                p {
+                    font-size: 0.8rem;
+                    max-width: 60%;
+                }
+            }
+
+            .materials-devices {
+                .devices {
+                    .column-paragraph {
+                        gap: 0;
+                    }
+                }
+            }
+        }
+
+
+        .equipment-container {
+            justify-content: center;
+
+            .container {
+                max-width: 100%;
+
+                .slide {
+                    .item {
+                        .content {
+                            align-items: end;
+                            text-align: center;
+
+                            h2 {
+                                width: 75%;
+                                font-size: 0.8rem;
+                            }
+
+
+
+                            p {
+                                display: none;
+                            }
+
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+
+    .fuel-section {
+        .fuel-txt {
+            .fuel-parapraph {
+                p {
+                    width: 80%;
+                }
+            }
+        }
+    }
+
+    .blackBox-section1,
+    .blackBox-section2 {
+        h2 {
+            font-size: 1.5rem;
+        }
+
+        .box-container {
+
+            .bb-box {
+                width: 300px;
+                height: 250px;
+            }
+        }
+    }
 }
